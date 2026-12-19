@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaWorld | Explore Marine Life</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="ocean-background">
+        <div class="light-rays"></div>
+        <div id="bubbles"></div>
+    </div>
+
+    <header class="navbar">
+        <a href="#" class="logo">🌊 AquaWorld</a>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#explore">Explore</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="eyebrow">DISCOVER THE BLUE PLANET</span>
+                <h1>Explore the<br><span>Underwater World</span></h1>
+                <p>Discover fascinating marine creatures, explore mysterious ocean depths and learn about life beneath the waves.</p>
+                <a href="#explore" class="explore-btn">Explore Marine Life ↓</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1546026423-cc4642628d2b?w=900" alt="Underwater ocean">
+            </div>
+        </section>
+
+        <section class="explore-section" id="explore">
+            <div class="section-heading">
+                <span>THE MARINE ENCYCLOPEDIA</span>
+                <h2>Discover Marine Life</h2>
+                <p>Explore amazing creatures from every corner of our oceans.</p>
+            </div>
+
+            <div class="controls">
+                <input type="text" id="searchInput" placeholder="🔍 Search marine creatures...">
+                <select id="categoryFilter">
+                    <option value="All">All Categories</option>
+                </select>
+            </div>
+
+            <div class="results-info">
+                <p id="resultCount">Loading creatures...</p>
+            </div>
+
+            <div class="creature-grid" id="creatureGrid"></div>
+        </section>
+
+        <section class="about-section" id="about">
+            <h2>Protect Our Oceans 🌊</h2>
+            <p>Our oceans are home to extraordinary life. Learn about marine biodiversity and why protecting underwater ecosystems matters.</p>
+        </section>
+    </main>
+
+    <div class="modal" id="creatureModal">
+        <div class="modal-content">
+            <button class="close-btn" id="closeModal">×</button>
+            <img id="modalImage" src="" alt="Marine creature">
+            <div class="modal-details">
+                <span id="modalCategory"></span>
+                <h2 id="modalName"></h2>
+                <i id="modalScientific"></i>
+                <p id="modalDescription"></p>
+                <div class="facts">
+                    <p><strong>Habitat:</strong> <span id="modalHabitat"></span></p>
+                    <p><strong>Diet:</strong> <span id="modalDiet"></span></p>
+                    <p><strong>Size:</strong> <span id="modalSize"></span></p>
+                    <p><strong>Lifespan:</strong> <span id="modalLifespan"></span></p>
+                    <p><strong>Conservation:</strong> <span id="modalStatus"></span></p>
+                </div>
+                <div class="fun-fact">
+                    <strong>Did you know?</strong>
+                    <p id="modalFact"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <h2>🌊 AquaWorld</h2>
+        <p>Discover. Explore. Protect.</p>
+        <p>© 2026 AquaWorld Marine Encyclopedia</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+    <script src="animations.js"></script>
+</body>
+</html>
